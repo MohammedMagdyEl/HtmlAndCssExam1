@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <!-- Question 1 -->
+    <!-- 
+    1- Explain :has() pseudo-class
+الـ :has() بيسموه "Parent Selector". هو بيسمح لك تختار عنصر بناءً على المحتوى اللي جواه. مثلاً لو عايز تدي ستايل لـ div بس بشرط يكون جواه img.
+
+2- What is CSS aspect-ratio property?
+خاصية بتسمح لك تحدد نسبة العرض للطول للعنصر (زي 16/9 أو 1/1) عشان يفضل محافظ على شكله حتى لو حجم الشاشة اتغير، وده بيمنع الـ Layout Shift.
+
+3- How would you optimize CSS for performance?
+Minification: تقليل حجم الملف بمسح المسافات.
+Critical CSS: تحميل الـ CSS اللي بيظهر أول الشاشة (Above the fold) الأول.
+Avoid @import: لأنها بتبطئ تحميل الملفات.
+Unused CSS: مسح الأكواد اللي مش مستخدمة.
+
+4- CSS Custom Properties (Variables) vs Sass variables?
+الـ CSS Variables (زي --main-color) بتشتغل "Runtime"، يعني تقدر تغيرها بالـ JavaScript وهي شغالة، وبتحترم الـ Inheritance. الـ Sass variables بتختفي بعد ما الكود يتحول لـ CSS عادي
+
+5- Grid Calculation (The Math)لو الـ Container عرضه 500px:اطرح القيمة الثابتة: $500 - 50 = 450$.الباقي (450) هيتقسم على عدد الـ fractions الكلي ($1fr + 2fr = 3$): $450 / 3 = 150$.العرض الأول: 50px.العرض الثاني (1fr): 150px.العرض الثالث (2fr): 300px.
+
+6- Critical Rendering Path?
+هو المسار اللي المتصفح بيمشي فيه عشان يحول الـ HTML و CSS و JS لبيكسلات حقيقية على الشاشة (DOM -> CSSOM -> Render Tree -> Layout -> Paint).
+
+7- Purpose of CSS clamp() function?
+بتحدد حجم "مرن" للعنصر بين قيمة صغرى وقيمة كبرى وقيمة مثالية (مثلاً فونت يكبر مع الشاشة بس ميزيدش عن حد معين).
+
+8- What is 'Layout Thrashing'?
+بيحصل لما الـ JavaScript يقعد يقرأ ويكتب في الـ DOM (زي الـ height أو width) بشكل متكرر وسريع، وده بيخلي المتصفح يضطر يعيد حسابات الـ Layout كذا مرة ويهنج الجهاز.
+
+9- Three choices within a form input (Select only one)?
+أفضل طريقة هي استخدام الـ Radio Buttons (<input type="radio">) بشرط يكون ليهم نفس الـ name عشان المستخدم يختار حاجة واحدة بس.
+
+10- :nth-child for every 3rd item starting from 2?
+المعادلة هتكون: li:nth-child(3n+2).
+الـ 3n عشان يختار كل تالت عنصر.
+الـ +2 عشان يبدأ العد من العنصر التاني.
+    -->
+
+    <!-- Question 2 -->
+    <!-- 1)
+لو عرض الصفحة اكبر من 1000بكسل الصورة الاولى ه تتعرض
+لو عرض الصفحة اكبر من 750بكسل الصورة الثانية ه تتعرض
+لو عرض الصفحة اقل من 750بكسل الصورة الثالثة ه تتعرض
+
+
+2)
+margin lifet = 5% From the  width of the parent + 5px
+
+3)
+"Header" هو عنوان للصف اللي فيه 10 و 18
+ -->
+
+    <!-- Question 3 -1 -->
+    <!-- <div class="items">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+      <div>4</div>
+    </div> -->
+
+    <!-- Question 3 -2 -->
+
+    <!-- p3,p4 -->
+
+    <!-- Question 4  -->
+    <!-- <div class="images">
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+        <div class="red">aa</div>
+       </div> -->
+
+    <script src="main.js"></script>
+  </body>
+</html>

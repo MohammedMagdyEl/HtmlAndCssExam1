@@ -1,0 +1,48 @@
+/* Question 3 -1*/
+/* example 1 */
+/* .items {
+  display: flex;
+  gap: 5px;
+    flex-direction: row;
+} */
+/* example 2 */
+/* .items {
+  display: flex;
+  gap: 5px;
+  flex-direction: row-reverse;
+} */
+/* example 3 */
+/* .items {
+  display: flex;
+  gap: 5px;
+} */
+/* example 4 */
+/* .items {
+  display: flex;
+  gap: 5px;
+  flex-direction: column-reverse;
+} */
+/* .items div {
+  border: red 1px solid;
+  padding: 5px;
+  color: red;
+  width: fit-content;
+} */
+
+/* Question 3 -2*/
+/* p3,p4  */
+
+/* //////////////////////////////////////////////////////// */
+/* Question 4  */
+/* .images{
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    gap: 5px;
+    width: 80%;
+    margin: 0 auto;
+}
+.images div{
+    background-color: red;
+    padding: 10px;
+
+} */
